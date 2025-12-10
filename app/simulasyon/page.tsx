@@ -254,8 +254,8 @@ export default function SimulationPage() {
                           <div className="flex justify-between">
                             <span className="font-medium">{q.label || q.id}</span>
                             <span className="text-sm text-gray-600">
-                              {q.type === 'likert5' && 'Likert 5\'li'}
-                              {q.type === 'likert3' && 'Likert 3\'lü'}
+                              {q.type === 'likert5' && 'Likert 5&apos;li'}
+                              {q.type === 'likert3' && 'Likert 3&apos;lü'}
                               {q.type === 'binary' && 'İkili'}
                               {q.type === 'multicategory' && `Çok Kategorili (${q.categories?.length || 0})`}
                             </span>
@@ -428,7 +428,7 @@ export default function SimulationPage() {
                 className="flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700"
               >
                 <Download size={16} />
-                Excel'e İndir
+                Excel&apos;e İndir
               </button>
             </div>
             <DataTable data={generatedData} questions={questions} />

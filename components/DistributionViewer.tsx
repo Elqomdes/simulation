@@ -59,8 +59,8 @@ export default function DistributionViewer({ questions, data }: DistributionView
               <div className="mb-3">
                 <h4 className="font-medium text-gray-900">{question.label || question.id}</h4>
                 <p className="text-sm text-gray-500">
-                  Toplam {data.length} gözlem • {question.type === 'likert5' && 'Likert 5\'li'}
-                  {question.type === 'likert3' && 'Likert 3\'lü'}
+                  Toplam {data.length} gözlem • {question.type === 'likert5' && 'Likert 5&apos;li'}
+                  {question.type === 'likert3' && 'Likert 3&apos;lü'}
                   {question.type === 'binary' && 'İkili'}
                   {question.type === 'multicategory' && `Çok Kategorili`}
                 </p>

@@ -68,8 +68,8 @@ export default function QuestionEditor({ questions, onQuestionsChange }: Questio
                     onChange={(e) => updateQuestion(question.id, { type: e.target.value as Question['type'] })}
                     className="w-full px-3 py-2 border rounded-lg"
                   >
-                    <option value="likert5">Likert 5'li</option>
-                    <option value="likert3">Likert 3'lü</option>
+                    <option value="likert5">Likert 5&apos;li</option>
+                    <option value="likert3">Likert 3&apos;lü</option>
                     <option value="binary">İkili (Evet/Hayır)</option>
                     <option value="multicategory">Çok Kategorili</option>
                   </select>
@@ -115,7 +115,7 @@ export default function QuestionEditor({ questions, onQuestionsChange }: Questio
 
         {questions.length === 0 && (
           <div className="text-center py-8 text-gray-500">
-            Henüz madde eklenmedi. "Madde Ekle" butonuna tıklayarak başlayın.
+            Henüz madde eklenmedi. &quot;Madde Ekle&quot; butonuna tıklayarak başlayın.
           </div>
         )}
       </div>

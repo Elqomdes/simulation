@@ -7,8 +7,8 @@ import FeaturesCarousel from '@/components/FeaturesCarousel';
 export default function Home() {
 
   const questionTypes = [
-    { name: 'Likert 5\'li', color: 'bg-blue-100 text-blue-800' },
-    { name: 'Likert 3\'lü', color: 'bg-green-100 text-green-800' },
+    { name: 'Likert 5&apos;li', color: 'bg-blue-100 text-blue-800' },
+    { name: 'Likert 3&apos;lü', color: 'bg-green-100 text-green-800' },
     { name: 'İkili (Evet/Hayır)', color: 'bg-purple-100 text-purple-800' },
     { name: 'Çok Kategorili', color: 'bg-orange-100 text-orange-800' }
   ];
